@@ -16,7 +16,7 @@ El resto de parámetros que no se indican aquí los dejamos a vuestra elección.
    * [IDs de las facciones](https://wiki.warsages.com/index.php/Faction.dbc)
 ```SQL
 DELETE FROM creature_template WHERE entry = 200001;
-INSERT INTO creature_template (`entry`,`modelid1`,`name`,`femaleName`,`subname`,`IconName`,`gossip_menu_id`,`minlevel`,`maxlevel`,`exp,faction`) VALUES (200001,33,'Luchador','','De campeonato','',0,10,15,0,14);
+INSERT INTO creature_template (`entry`,`modelid1`,`name`,`femaleName`,`subname`,`IconName`,`gossip_menu_id`,`minlevel`,`maxlevel`,`exp`,`faction`) VALUES (200001,33,'Luchador','','De campeonato','',0,10,15,0,14);
 ```
 #### Nota:
 Para consultar la entrada creada puedes ejecutar el siguiente comando:
