@@ -16,10 +16,18 @@ El resto de parámetros que no se indican aquí los dejamos a vuestra elección.
    * [IDs de las facciones](https://wiki.warsages.com/index.php/Faction.dbc)
 ```SQL
 DELETE FROM creature_template WHERE entry = 200001;
-INSERT INTO creature_template (entry,modelid1,name,femaleName,subname,IconName,gossip_menu_id,minlevel,maxlevel,exp,faction) VALUES (200001,33,'Luchador','','De campeonato','',0,10,15,0,14);
+INSERT INTO creature_template (`entry`,`modelid1`,`name`,`femaleName`,`subname`,`IconName`,`gossip_menu_id`,`minlevel`,`maxlevel`,`exp,faction`) VALUES (200001,33,'Luchador','','De campeonato','',0,10,15,0,14);
 ```
 #### Nota:
 Para consultar la entrada creada puedes ejecutar el siguiente comando:
 ```SQL
 SELECT * FROM creature_template WHERE entry = 200001;
+```
+2. Creación de la entrada en [smart_scripts](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/2130108/smart+scripts) para la criatura creada.
+
+```SQL
+UPDATE `creature_template` SET `AIName`='SmartAI' WHERE `entry`=200001;
+DELETE FROM `smart_scripts` WHERE `entryorguid` =200001 AND `source_type`=0;
+INSERT INTO `smart_scripts` (`entryorguid`,`source_type`,`id`,`link`,`event_type`,`event_phase_mask`,`event_chance`,`event_flags`,`event_param1`,`event_param2`,`event_param3`,`event_param4`,`action_type`,`action_param1`,`action_param2`,`action_param3`,`action_param4`,`action_param5`,`action_param6`,`target_type`,`target_param1`,`target_param2`,`target_param3`,`target_x`,`target_y`,`target_z`,`target_o`,`comment`) VALUES
+(200001,0,0,0,0,0,100,0,5000,5000,5000,5000,11,133,0,0,0,0,0,2,0,0,0,0,0,0,0,'Taller tecnico - Luchador Ogro - En combate - Lanzar hechizo 133');
 ```
