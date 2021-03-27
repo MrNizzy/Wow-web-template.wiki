@@ -36,3 +36,12 @@ Para consultar la entrada creada puedes ejecutar el siguiente comando:
 ```SQL
 SELECT * FROM smart_scripts WHERE entryorguid = 200001;
 ```
+
+## Testeando Conditions
+
+```SQL
+DELETE FROM conditions WHERE SourceEntry = 200001 AND ConditionValue1 = 67;
+INSERT INTO `conditions` (SourceTypeOrReferenceId,SourceGroup,SourceEntry,SourceId,ConditionTypeOrReference,ConditionTarget,ConditionValue1,ConditionValue2,ConditionValue3) 
+VALUES (22,1,200001,0,6,1,67,0,0);
+SELECT * FROM conditions WHERE SourceEntry = 200001 AND ConditionValue1 = 67;
+```
