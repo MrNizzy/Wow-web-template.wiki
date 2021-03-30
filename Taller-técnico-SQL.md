@@ -11,7 +11,7 @@ Queremos crear un PNJ llamado «Luchador», con aspecto de ogro y perteneciente 
 El resto de parámetros que no se indican aquí los dejamos a vuestra elección.
 
 ## Solución
-> Advertencia. Este solución aún no está finalizada y tiene errores, procure no realizarlo.
+> Advertencia. Esta solución aún no está finalizada y tiene errores, procure no realizarla.
 1. Creación del personaje en la tabla [creature_template](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/1200128167/creature+template+3.3.5a).
    * [IDs de las criaturas](https://wowpedia.fandom.com/wiki/CreatureDisplayID)
    * [IDs de las facciones](https://wiki.warsages.com/index.php/Faction.dbc)
