@@ -1,6 +1,6 @@
 # Taller técnico SQL
 * [SQL][SQL]
-   * [PNJ Luchador][luchador]
+   * [PNJ Luchador (incompleto)][luchador]
    * [Bartolo - El borracho][bartolo]
 
 [SQL]: https://github.com/MrNizzy/Wow-web-template/wiki/Taller-t%C3%A9cnico-SQL
