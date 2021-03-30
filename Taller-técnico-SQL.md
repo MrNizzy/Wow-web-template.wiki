@@ -128,3 +128,7 @@ VALUES (90000, 1, 32912, 0, 0, 0);
 
 SELECT * FROM creature_equip_template WHERE entry = 90000;
 ```
+
+### Resultado
+
+![Larry](https://i.ibb.co/PxR1xrq/Wo-WScrn-Shot-032921-230246.jpg)
