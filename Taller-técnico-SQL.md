@@ -11,6 +11,7 @@ Queremos crear un PNJ llamado «Luchador», con aspecto de ogro y perteneciente 
 El resto de parámetros que no se indican aquí los dejamos a vuestra elección.
 
 ## Solución
+> Advertencia. Este solución aún no está finalizada y tiene errores, procure no realizarlo.
 1. Creación del personaje en la tabla [creature_template](https://trinitycore.atlassian.net/wiki/spaces/tc/pages/1200128167/creature+template+3.3.5a).
    * [IDs de las criaturas](https://wowpedia.fandom.com/wiki/CreatureDisplayID)
    * [IDs de las facciones](https://wiki.warsages.com/index.php/Faction.dbc)
@@ -46,7 +47,6 @@ VALUES (22,1,200001,0,6,1,67,0,0);
 SELECT * FROM conditions WHERE SourceEntry = 200001 AND ConditionValue1 = 67;
 ```
 
-
 # [[SQL] Bartolo el borracho](https://forum.warsages.com/t/sql-bartolo-el-borracho/188)
 ## Por [Taurinator](https://forum.warsages.com/u/Taurinator) y solucionado por [MrNizzy](https://github.com/MrNizzy)
 
@@ -77,7 +77,7 @@ Para crear la frase/diálogo lo hacemos de la siguiente manera.
 DELETE FROM creature_text WHERE entry = 90000;
 
 INSERT INTO creature_text (entry, groupid, id, TEXT,TYPE, LANGUAGE, probability, duration, TextRange, COMMENT)
-VALUES (90000, 0, 0, 'Tengo que dejar la bebida.', 12, 0, 100, 0, 0, 'Larry - El borrachín');
+VALUES (90000, 0, 0, 'Tengo que dejar la bebida.', 12, 0, 100, 0, 0, 'Bartolo - El borracho');
 
 SELECT * FROM creature_text WHERE entry = 90000;
 ```
